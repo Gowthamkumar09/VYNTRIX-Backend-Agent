@@ -1,0 +1,10 @@
+{
+  "name": "vyntrix-backend-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Validates HTTP API route definitions, health endpoints, and generates structured Node.js backend service scaffolds.",
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "test": "node --test test/agent.test.mjs"
+  }
+}
